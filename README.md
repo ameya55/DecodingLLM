@@ -2,51 +2,51 @@
 
 **How Large Language Models Work from First Principles to Frontier Systems (2026 Open-Source Edition)**
 
-[![Read the Book (PDF)](https://img.shields.io/badge/Read%20the%20Book-PDF%20(188%20Pages%20%7C%203.4%20MB)-2563EB.svg)](dist/Decoding_LLMs_From_Tokens_to_Reasoning.pdf)
-[![Content License: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT)
-[![Code License: MIT](https://img.shields.io/badge/Code%20%26%20Notebooks-MIT-green.svg)](LICENSE-CODE)
+[![Read the Book (PDF)](https://img.shields.io/badge/Read%20the%20Book-PDF%20(188%20Pages%20%7C%203.4%20MB)-2563EB.svg)](Decoding_LLMs_From_Tokens_to_Reasoning.pdf)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg)](LICENSE)
 [![AI Transparency](https://img.shields.io/badge/Built%20With-AI%20Under%20Human%20Supervision-6366F1.svg)](#how-this-book-was-built-ai-under-human-supervision)
-[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-10B981.svg)](CONTRIBUTING.md)
+[![Feedback Welcome](https://img.shields.io/badge/Reader%20Feedback-Welcome-10B981.svg)](#how-to-contribute-and-share-suggestions)
 
-**Decoding LLMs** is a free, open-source, 38-chapter, diagram-driven technical book designed to demystify Large Language Models from first principles to 2026 frontier systems—written for curious readers, product leaders, software engineers, and AI architects who want real mechanical understanding without drowning in opaque proof notation.
+**Decoding LLMs** is a free, open-source, 38-chapter visual book built to make Large Language Models genuinely understandable—from raw text and tokenization all the way to 2026 frontier reasoning models, multimodal systems, RAG, MCP agents, and AI security.
 
 ---
 
-## Start Reading Immediately
+## Read or Download the Book
 
-- **Download / Read the Full Verified PDF**: [`dist/Decoding_LLMs_From_Tokens_to_Reasoning.pdf`](dist/Decoding_LLMs_From_Tokens_to_Reasoning.pdf) *(188 pages, 3.38 MB, clickable Table of Contents, vector diagrams & LaTeX formulas)*
-- **Browse Chapter Source Files**: [`src/chapters/`](src/chapters/)
-- **Run Companion PyTorch Notebooks**: [`notebooks/`](notebooks/)
+- **Full Book PDF (188 pages, 3.38 MB)**: [**`Decoding_LLMs_From_Tokens_to_Reasoning.pdf`**](Decoding_LLMs_From_Tokens_to_Reasoning.pdf)
+  - Click the file above to read directly in your browser or download it for offline reading on desktop, tablet, or e-reader.
+  - Includes a fully linked Table of Contents, vector architecture diagrams, chapter infographics, mathematical intuition, a comprehensive glossary, and a master formula & VRAM cheat sheet.
 
 ---
 
 ## How to Use This Book
 
-Every chapter follows a consistent pedagogical blueprint: **In Plain English** (3-bullet jargon-free summary) → **Core Architecture Diagram** → **Intuitive Analogy** → **Under the Hood** (mechanics & math) → **Real-World Impact & Infographic** → **Busting the Myth** → **Architect's Note** (production trade-offs & VRAM rules of thumb).
+Every chapter follows a consistent visual blueprint:
+**In Plain English** (3-bullet jargon-free summary) → **Core Architecture Diagram** → **Intuitive Analogy** → **Under the Hood** (mechanics & math) → **Real-World Impact & Infographic** → **Busting the Myth** → **Architect's Note** (production trade-offs & VRAM rules of thumb).
 
-Pick the reading track that matches your goals:
+Choose the reading track that best matches your background:
 
 | Reading Track | Best For | Recommended Path |
 | :--- | :--- | :--- |
-| **Executive & PM Track** | Product Managers, Leaders, Non-Technical Readers | Read each chapter's **In Plain English** box, **Analogy**, **Real-World Impact**, and **Busting the Myth** sections. |
-| **Software Engineer Track** | Backend, Full-Stack & Applied AI Engineers | Read **Under the Hood**, study the vector schematics, focus on Parts 5–6 (Serving, RAG, MCP Agents, Multimodal, Guardrails), and run the notebooks in [`notebooks/`](notebooks/). |
-| **AI Architect Track** | ML Engineers & Infrastructure Architects | Read cover-to-cover, paying close attention to the **Architect's Notes**, VRAM/scaling equations, and the **Master Cheat Sheet** ([`src/backmatter/99_cheat_sheet.md`](src/backmatter/99_cheat_sheet.md)). |
+| **Executive & PM Track** | Product Managers, Leaders, Curious Readers | Read each chapter's **In Plain English** box, **Analogy**, **Real-World Impact**, and **Busting the Myth** sections. |
+| **Software Engineer Track** | Backend, Full-Stack & Applied AI Engineers | Read **Under the Hood**, study the architecture diagrams, and dive deep into Parts 5 & 6 (Serving, Quantization, RAG, MCP Agents, Multimodal, Guardrails). |
+| **AI Architect Track** | ML Engineers & Infrastructure Architects | Read cover-to-cover, paying close attention to the **Architect's Notes**, VRAM/scaling formulas, and the **Master Cheat Sheet** in the backmatter. |
 
 ---
 
 ## How This Book Was Built: AI Under Human Supervision
 
-Transparency matters—especially in an open-source book explaining how modern AI works.
+Transparency matters—especially in a book about how AI works.
 
-**I openly acknowledge that I used Large Language Models to help build this book, under continuous human direction and supervision:**
-- **Human Direction, Architecture & Verification (Ameya)**: Conceived the 6-part, 38-chapter curriculum, analogies, engineering trade-offs, and production framing; reviewed, edited, and verified technical claims, formulas, and visual clarity; and guided the automated quality-assurance pipeline across all 188 pages.
-- **AI Assistance**: Used as a drafting, editing, code-generation, diagram-scripting, and quality-checking partner to expand outlines into structured prose, generate deterministic vector SVGs and companion notebooks, and catch formatting/math issues.
+**I openly acknowledge that I used Large Language Models to help build this book, under continuous human supervision:**
+- **Human Supervision & Direction (Ameya)**: Designed the 6-part, 38-chapter curriculum, real-world analogies, engineering trade-offs, and target audience framing; reviewed, edited, and verified technical concepts, equations, and visual clarity across every page.
+- **AI Assistance**: Used as a drafting, editing, and diagram-formatting assistant to turn outlines and notes into a structured, cohesive open-source book.
 
-Because AI helped accelerate drafting, **community peer review is deeply valued**—if you spot an inaccuracy, an outdated benchmark, or a clearer explanation, please open an issue or pull request!
+Because LLMs helped accelerate the writing process, **human reader feedback and community review are especially valuable**—every correction, suggestion, and critique makes the next edition stronger for everyone.
 
 ---
 
-## Book Roadmap (6 Parts, 38 Chapters)
+## What's Inside (6 Parts, 38 Chapters)
 
 - **Part I — The Foundations: From Words to Tensors** (`Ch 01–07`): Next-Token Prediction, Data Curation, BPE Tokenization, Semantic Embeddings, Tensors & PyTorch, Loss & Backpropagation, The Bigram Baseline.
 - **Part II — The Attention Engine & Transformer Block** (`Ch 08–15`): Self-Attention Intuition, The Q/K/V Database, Multi-Head Attention, MQA/GQA/MLA & Hybrid Attention, Positional Encoding (Sinusoidal/RoPE/ALiBi), FFN & SwiGLU, Normalization & Residual Stability, Transformer Block Assembly.
@@ -58,72 +58,21 @@ Because AI helped accelerate drafting, **community peer review is deeply valued*
 
 ---
 
-## Companion PyTorch Notebooks (`notebooks/`)
+## How to Contribute and Share Suggestions
 
-Hands-on, minimal (~20–40 line) PyTorch implementations to verify core mechanics directly:
+This repository is dedicated to improving **the book itself**—no coding required! Whether you are a student, engineer, researcher, or first-time reader, your feedback directly shapes future editions of the PDF.
 
-1. [`01_bpe_tokenization.ipynb`](notebooks/01_bpe_tokenization.ipynb) — Byte-Pair Encoding merge loop from scratch.
-2. [`02_bigram_vs_attention.ipynb`](notebooks/02_bigram_vs_attention.ipynb) — Bigram transition matrix vs. Scaled Dot-Product Self-Attention.
-3. [`03_rope_and_swiglu.ipynb`](notebooks/03_rope_and_swiglu.ipynb) — Rotary Position Embeddings (RoPE) & SwiGLU gated FFN.
-4. [`04_mini_transformer_block.ipynb`](notebooks/04_mini_transformer_block.ipynb) — Pre-RMSNorm + GQA + Residual Transformer block walkthrough.
-5. [`05_lora_from_scratch.ipynb`](notebooks/05_lora_from_scratch.ipynb) — Low-Rank Adaptation (`W + B @ A`) with frozen base weights.
-6. [`06_sampling_and_kv_cache.ipynb`](notebooks/06_sampling_and_kv_cache.ipynb) — Temperature, Top-p, Min-p, Constrained Masking & KV Cache speedup benchmark.
+Here is how you can contribute via **GitHub Issues** or **GitHub Discussions**:
 
----
+1. **Report Errata or Technical Corrections**: Spot a typo, unclear formula, factual gap, or visual glitch? Open a GitHub Issue with the **Chapter number** and **Page number** from the PDF.
+2. **Suggest Clearer Analogies or Examples**: Have a real-world analogy or production case study that explains a concept even better? Share it in Discussions or Issues.
+3. **Request New Topics or 2026+ Updates**: LLMs evolve rapidly—propose new architectures, papers, benchmarks, or chapters you would love to see in the next edition.
+4. **Diagram & Readability Feedback**: Let us know if any schematic, infographic, or table could be clearer or more helpful.
 
-## Contribute, Suggest Improvements & Report Errata
-
-This book is meant to evolve with the AI community! Contributions of every size are welcome—whether you are a first-time reader or a systems researcher:
-
-- **Spot a typo, broken equation, or unclear explanation?** Open a **GitHub Issue** with the chapter number and page number.
-- **Have a suggestion for a new topic, case study, or clearer analogy?** Start a **GitHub Discussion** or submit a Pull Request.
-- **Want to add a companion notebook, diagram improvement, or translation?** Check [`CONTRIBUTING.md`](CONTRIBUTING.md) for style guidelines and run `python scripts/lint_book.py` before opening your PR.
-
----
-
-## Building the Book Locally
-
-All build scripts use relative paths and run cleanly on Windows, macOS, and Linux:
-
-```bash
-# 1. Install Python dependencies and headless Chromium
-pip install -r requirements.txt
-playwright install chromium
-
-# 2. (Optional) Regenerate all 44 Mermaid SVGs and 38 chapter infographics
-python scripts/pre_render_diagrams.py
-python scripts/generate_infographics.py
-
-# 3. Assemble Markdown/HTML and compile the two-pass publication PDF (exact TOC page numbers)
-python scripts/build_pdf.py
-
-# 4. Run the automated quality gate (DOM, LaTeX, SVGs, PDF hygiene, TOC, spelling)
-python scripts/lint_book.py
-```
-
----
-
-## Repository Structure
-
-```text
-DecodingLLMs/
-├── dist/                   # Verified compiled PDF ready to read
-├── notebooks/              # 6 runnable companion PyTorch notebooks
-├── scripts/                # Reproducible SVG, infographic, PDF build & lint pipeline
-├── src/
-│   ├── frontmatter/        # Cover, License & AI Transparency, Preface, How to Read
-│   ├── parts/              # 6 Part divider & pipeline overview files
-│   ├── chapters/           # 38 Markdown chapters
-│   ├── backmatter/         # Conclusion, Glossary, Master Cheat Sheet, Attribution
-│   └── assets/             # CSS stylesheet & deterministic vector SVGs
-├── CONTRIBUTING.md         # Contribution & errata guide
-├── CITATION.cff            # Academic citation metadata
-└── LICENSE*                # Open-source licensing
-```
+All contributors whose suggestions or corrections are incorporated into future editions will be gladly credited in the book's Acknowledgments!
 
 ---
 
 ## License
 
-- **Prose, Diagrams & Visual Assets (`src/`)**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT)
-- **Build Scripts & Companion Notebooks (`scripts/`, `notebooks/`)**: [MIT License](LICENSE-CODE)
+This book is released as an open-source educational resource under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE)**—you are free to read, share, teach with, translate, and adapt the material as long as you give appropriate credit to the author.
